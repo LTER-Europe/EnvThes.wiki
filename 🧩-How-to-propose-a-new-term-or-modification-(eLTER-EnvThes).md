@@ -56,7 +56,7 @@ Click “Add a new proposal” and fill in the form:
 * Definition (in English)
 * Parent concept (if applicable)
 
-➡️ You can access the notes and feedback interface directly [here](https://ecoportal.lifewatch.eu/notes/new_proposal?ontology_id=ENVTHES&parent_id=https%3A%2F%2Fdata.ecoportal.lifewatch.eu%2Fontologies%2FENVTHES&parent_type=ontology).
+➡️ You can access the notes and feedback interface directly [here](https://ecoportal.lifewatch.eu/ontologies/ENVTHES?p=notes).
 
 #### 💬 Add a new comment
 
@@ -65,7 +65,7 @@ Include:
 * Subject
 * Comment text
 
-➡️ You can access the notes and feedback interface directly [here](https://ecoportal.lifewatch.eu/notes/new_comment?ontology_id=ENVTHES&parent_id=https%3A%2F%2Fdata.ecoportal.lifewatch.eu%2Fontologies%2FENVTHES&parent_type=ontology).
+➡️ You can access the notes and feedback interface directly [here](https://ecoportal.lifewatch.eu/ontologies/ENVTHES?p=notes).
 
 -----
 
