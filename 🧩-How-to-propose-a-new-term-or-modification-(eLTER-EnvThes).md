@@ -1,5 +1,3 @@
-# 🧩 How to propose a new term or modification (eLTER EnvThes)
-
 The eLTER EnvThes vocabulary is a community-maintained resource.
 Members of the eLTER network and the wider research community can contribute by suggesting new terms, proposing modifications, or submitting comments or clarifications.
 
