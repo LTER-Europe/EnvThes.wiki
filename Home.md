@@ -1,10 +1,10 @@
-🧩 # How to propose a new term or modification (eLTER EnvThes)
+# 🧩 How to propose a new term or modification (eLTER EnvThes)
 
 The eLTER EnvThes vocabulary is a community-maintained resource. Researchers and contributors from the eLTER network and beyond are encouraged to suggest new terms, propose modifications, or request clarifications about definitions and structure.
 
 ---
 
-🪪 ## Step 1 — Create or sign in to your GitHub account
+## 🪪 Step 1 — Create or sign in to your GitHub account
 
 If you don’t have a GitHub account yet:
 
@@ -16,7 +16,7 @@ Once logged in, you can open, comment on, and track issues in this repository.
 
 ---
 
-🗂️ ## Step 2 — Choose the appropriate issue type
+## 🗂️ Step 2 — Choose the appropriate issue type
 
 Use one of the predefined templates depending on your contribution type.
 
@@ -32,9 +32,9 @@ Each form will guide you through the required details such as definitions, refer
 
 ---
 
-🧾 ## Step 3 — Fill in the form
+## 🧾 Step 3 — Fill in the form
 
-🆕 ### For new terms
+### 🆕 For new terms
 Include:
 - Proposed term (prefLabel)
 - Definition (English preferred)
@@ -43,7 +43,7 @@ Include:
 - Reason for inclusion
 - Optional metadata (language, contributor ORCID, affiliation/project)
 
-✏️ ### For modifications
+### ✏️ For modifications
 Include:
 - Term to be updated (Identifier or prefLabel)
 - Current definition or attributes
@@ -51,7 +51,7 @@ Include:
 - Reason for change
 - Supporting reference (if available)
 
-🧭 ### For clarifications
+### 🧭 For clarifications
 Include:
 - Term or section in question
 - Specific doubt or comment
@@ -59,7 +59,7 @@ Include:
 
 ---
 
-🔍 ## Step 4 — Review and approval process
+## 🔍 Step 4 — Review and approval process
 
 Once submitted, your proposal will:
 1. Be reviewed by the EnvThes maintainers (currently [@OggioniAle](https://github.com/OggioniAle) and [@mabablue](https://github.com/mabablue))
@@ -69,7 +69,7 @@ Once submitted, your proposal will:
 
 ---
 
-⚙️ ## Automated publication workflow
+## ⚙️ Automated publication workflow
 
 The sheet2rdf GitHub Action ensures that the EnvThes vocabulary remains FAIR, versioned, and synchronised with its authoritative source:
 - Fetches the updated Google Sheet as .xlsx and .csv
@@ -79,14 +79,14 @@ The sheet2rdf GitHub Action ensures that the EnvThes vocabulary remains FAIR, ve
 
 ---
 
-📜 ## License and credits
+## 📜 License and credits
 
 All contributions fall under the CC BY 4.0 license (https://creativecommons.org/licenses/by/4.0/).  
 Approved contributors are recorded in the vocabulary metadata as dct:creator or dct:contributor.
 
 ---
 
-💬 ## Need help?
+## 💬 Need help?
 
 - Comment on an existing Issue: https://github.com/LTER-Europe/EnvThes/issues  
 - Tag a maintainer: @OggioniAle or @mabablue
