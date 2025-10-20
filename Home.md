@@ -89,4 +89,4 @@ Approved contributors are recorded in the vocabulary metadata as dct:creator or 
 ## 💬 Need help?
 
 - Comment on an existing Issue: https://github.com/LTER-Europe/EnvThes/issues  
-- Tag a maintainer: @OggioniAle or @mabablue
+- Tag a maintainer: [@OggioniAle](https://github.com/OggioniAle) and [@mabablue](https://github.com/mabablue)
